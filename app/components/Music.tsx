@@ -15,6 +15,22 @@ type Release = {
 
 const RELEASES: Release[] = [
   {
+    title: "Babby Bubblez",
+    year: 2026,
+    label: "Sculpted Sounds",
+    cover:
+      "https://geo-media.beatport.com/image_size/500x500/e24bd56c-45a4-437a-af5e-d30f783fe66a.jpg",
+    link: "https://www.beatport.com/release/baby-bubblez/7463617",
+  },
+  {
+    title: "Belong",
+    year: 2026,
+    label: "Sculpted Sounds",
+    cover:
+      "https://geo-media.beatport.com/image_size/500x500/55580b2f-d560-4073-931d-a5d33abf1511.jpg",
+    link: "https://www.beatport.com/release/belong/7031331",
+  },
+  {
     title: "Cosmic Era",
     year: 2025,
     label: "Sculpted Sounds",
